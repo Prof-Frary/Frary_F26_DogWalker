@@ -8,11 +8,12 @@ namespace Frary_F26_DogWalker
     public partial class Form1 : Form
     {
         private string petServiceTransOutput = "TranactionOutput.txt";
-        private string petServiceCFG   = "PetServicesCFG1.txt";
+        private string petServiceCFG = "PetServicesCFG.txt";
         private string serviceType;
         private const int LISTBOX = 1;
         private const int FILE = 2;
         private const int BOTH = 3;
+        private Form2 secondForm;
         public Form1()
         {
             InitializeComponent();
@@ -91,9 +92,9 @@ namespace Frary_F26_DogWalker
                 DogWalker dWalker2 = new DogWalker(petName, numPerWeek, serviceType);
 
                 // output 
-                outputMsg("************** Transaction Output at " + DateTime.Now.ToString("G") + " ****************",FILE);
-                outputMsg(dWalker2.ToString(), BOTH);             
-               
+                outputMsg("************** Transaction Output at " + DateTime.Now.ToString("G") + " ****************", FILE);
+                outputMsg(dWalker2.ToString(), BOTH);
+
             }
             else
             {
@@ -108,8 +109,8 @@ namespace Frary_F26_DogWalker
             }
 
         }
-        
-        private void outputMsg (string msg, int type)
+
+        private void outputMsg(string msg, int type)
         {
             StreamWriter sw;
             if (type == FILE || type == BOTH)
@@ -126,7 +127,7 @@ namespace Frary_F26_DogWalker
                 {
                     lstOut.Items.Add(lines[i]);
                 }
-               
+
             }
         }
 
@@ -153,6 +154,9 @@ namespace Frary_F26_DogWalker
         private void Form1_Load(object sender, EventArgs e)
         {
             rdoDogWalk.Checked = true;
+
+            secondForm = new Form2();
+
             StreamReader sr;
             bool fileExists = false;
             int numTries = 0;
@@ -165,6 +169,7 @@ namespace Frary_F26_DogWalker
                     sr = File.OpenText(petServiceCFG);
                     // if file exists the rest of this code runs 
                     fileExists = true;
+
                     string temp = sr.ReadLine();
                     DogWalker.WalkServiceCost = decimal.Parse(temp);
                     temp = sr.ReadLine();
@@ -177,7 +182,8 @@ namespace Frary_F26_DogWalker
                 {
                     // If the user tries to open the file more than a certain amount assume
                     // the file doesn't exist and populate the values with hardcoded values 
-                    if (numTries <= MAX_TRIES) {
+                    if (numTries <= MAX_TRIES)
+                    {
                         // need the message box otherwise the user might be confused why they are getting the 
                         // OPenFile Dialog box
                         MessageBox.Show("The configuration file " + petServiceCFG + " was not found. Please select the file. \n The message was " + ex.Message,
@@ -186,7 +192,8 @@ namespace Frary_F26_DogWalker
                         openFileDialog1.Filter = "Text files (*.txt)|*.txt|All files (*.*)|*.*";
                         openFileDialog1.ShowDialog();
                         petServiceCFG = openFileDialog1.FileName;
-                    } else
+                    }
+                    else
                     {
                         DogWalker.WalkServiceCost = 25.0m;
                         DogWalker.ParkServiceCost = 30.0m;
@@ -217,9 +224,57 @@ namespace Frary_F26_DogWalker
 
         private void rdoPetSitting_CheckedChanged(object sender, EventArgs e)
         {
-            if(rdoPetSitting.Checked)
+            if (rdoPetSitting.Checked)
             {
                 serviceType = DogWalker.PET_SITTING_TYPE;
+            }
+        }
+
+        private void settSettingsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            secondForm.ShowDialog();
+        }
+
+        private void printLogFileToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // This is the max number of lines to be read in 
+            const int MAX_LINES = 1000;
+            // this declares an array of strings to hold ALL the lines of the file
+            string[] logLines = new string[MAX_LINES];
+            // this keeps track of how many lines are actually read in
+            int numLines = 0;
+            StreamReader sr = File.OpenText(petServiceTransOutput);
+            while (!sr.EndOfStream)   
+            {               
+                logLines[numLines] = sr.ReadLine();
+
+                // generally you want to increment the counter
+                // at the very end of the loop
+                numLines++;
+            }
+            sr.Close();
+            // this is the number of lines the beginning of the trasaction is 
+            //from the radio button indication
+            int begTrans = 2;
+            int endTrans = 3;
+            /// this loop goess through each line read in
+            for (int i = 0; i < numLines; i++)
+            {
+                // need to determine if the line is the radio button line and 
+                // if the tranaction matches the current radio button
+                if (logLines[i].Contains("Service type is " + serviceType))
+                {
+                   for (int j = i - begTrans; j <= i + endTrans; j++)
+                    {
+                        lstOut.Items.Add(logLines[j]);
+                    }
+                    //if you want to make this more efficient you can move the i counter down
+                    // Generally you don;t want to change a for loop counter but
+                    // in this case it is OK since you are done with the lines that were just printed
+                    // Also you should be very careful if you decide to make this kind of change
+                    i = i + endTrans;
+                }
+
             }
         }
     }

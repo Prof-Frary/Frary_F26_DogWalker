@@ -1,177 +1,54 @@
-Pet name is Jeter
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $20.00
-Total weekly cost is $80.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $20.00
-Total weekly cost is $80.00
-Pet name is Jeter
-Service type is Dog Park
-Number of walks/services per week is 4
-Cost per service is $25.00
-Total weekly cost is $100.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Dog Park
-Number of walks/services per week is 4
-Cost per service is $25.00
-Total weekly cost is $100.00
-Pet name is Jeter
-Service type is Pet Sitting
-Number of walks/services per week is 4
-Cost per service is $30.00
-Total weekly cost is $120.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Pet Sitting
-Number of walks/services per week is 4
-Cost per service is $30.00
-Total weekly cost is $120.00
-************** Transaction Output at 10/26/2026 11:30:50 AM ****************
-Pet name is kdsg;jdsfl
-Service type is Dog Walk
-Number of walks/services per week is 5
-Cost per service is $20.00
-Total weekly cost is $100.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is kdsg;jdsfl
-Service type is Dog Walk
-Number of walks/services per week is 5
-Cost per service is $20.00
-Total weekly cost is $100.00
-************** Transaction Output at 10/26/2026 11:30:53 AM ****************
-Pet name is kdsg;jdsfl
-Service type is Dog Park
-Number of walks/services per week is 5
-Cost per service is $25.00
-Total weekly cost is $125.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is kdsg;jdsfl
-Service type is Dog Park
-Number of walks/services per week is 5
-Cost per service is $25.00
-Total weekly cost is $125.00
-************** Transaction Output at 10/26/2026 11:30:55 AM ****************
-Pet name is kdsg;jdsfl
-Service type is Pet Sitting
-Number of walks/services per week is 5
-Cost per service is $30.00
-Total weekly cost is $150.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is kdsg;jdsfl
-Service type is Pet Sitting
-Number of walks/services per week is 5
-Cost per service is $30.00
-Total weekly cost is $150.00
-************** Transaction Output at 10/26/2026 11:30:58 AM ****************
-Pet name is kdsg;jdsfl
-Service type is Pet Sitting
-Number of walks/services per week is 5
-Cost per service is $30.00
-Total weekly cost is $150.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is kdsg;jdsfl
-Service type is Pet Sitting
-Number of walks/services per week is 5
-Cost per service is $30.00
-Total weekly cost is $150.00
-************** Transaction Output at 11/2/2026 11:26:48 AM ****************
+************** Transaction Output at 11/23/2026 12:05:47 PM ****************
 Pet name is Jeter
 Service type is Dog Walk
 Number of walks/services per week is 4
 Cost per service is $100.00
 Total weekly cost is $400.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $100.00
-Total weekly cost is $400.00
-************** Transaction Output at 11/2/2026 11:26:54 AM ****************
+************** Transaction Output at 11/23/2026 12:05:50 PM ****************
 Pet name is Jeter
 Service type is Dog Park
 Number of walks/services per week is 4
 Cost per service is $200.00
 Total weekly cost is $800.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Dog Park
+************** Transaction Output at 11/23/2026 12:05:53 PM ****************
+Pet name is Jeter
+Service type is Pet Sitting
 Number of walks/services per week is 4
+Cost per service is $300.00
+Total weekly cost is $1,200.00
+************** Transaction Output at 11/23/2026 12:06:02 PM ****************
+Pet name is Brindle
+Service type is Pet Sitting
+Number of walks/services per week is 3
+Cost per service is $300.00
+Total weekly cost is $900.00
+************** Transaction Output at 11/23/2026 12:06:04 PM ****************
+Pet name is Brindle
+Service type is Dog Park
+Number of walks/services per week is 3
 Cost per service is $200.00
-Total weekly cost is $800.00
-************** Transaction Output at 11/2/2026 11:27:03 AM ****************
-Pet name is Jeter
-Service type is Pet Sitting
-Number of walks/services per week is 4
-Cost per service is $300.00
-Total weekly cost is $1,200.00
-The getType will give me Frary_F26_DogWalker.DogWalker
-The ToString will give me Pet name is Jeter
-Service type is Pet Sitting
-Number of walks/services per week is 4
-Cost per service is $300.00
-Total weekly cost is $1,200.00
-************** Transaction Output at 11/4/2026 10:29:09 AM ****************
-Pet name is gfdgdaf
+Total weekly cost is $600.00
+************** Transaction Output at 11/23/2026 12:06:06 PM ****************
+Pet name is Brindle
 Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $20.00
-Total weekly cost is $80.00
-************** Transaction Output at 11/4/2026 10:29:13 AM ****************
-Pet name is gfdgdaf
-Service type is Dog Park
-Number of walks/services per week is 4
-Cost per service is $25.00
-Total weekly cost is $100.00
-************** Transaction Output at 11/4/2026 10:29:17 AM ****************
-Pet name is gfdgdaf
-Service type is Pet Sitting
-Number of walks/services per week is 4
-Cost per service is $30.00
-Total weekly cost is $120.00
-************** Transaction Output at 11/4/2026 11:13:49 AM ****************
-Pet name is Jlgjdlgj
+Number of walks/services per week is 3
+Cost per service is $100.00
+Total weekly cost is $300.00
+************** Transaction Output at 11/23/2026 12:06:18 PM ****************
+Pet name is Fritzie
 Service type is Dog Walk
 Number of walks/services per week is 2
-Cost per service is $25.00
-Total weekly cost is $50.00
-************** Transaction Output at 11/4/2026 11:13:54 AM ****************
-Pet name is Jlgjdlgj
+Cost per service is $100.00
+Total weekly cost is $200.00
+************** Transaction Output at 11/23/2026 12:06:25 PM ****************
+Pet name is Fritzie
 Service type is Dog Park
 Number of walks/services per week is 2
-Cost per service is $30.00
-Total weekly cost is $60.00
-************** Transaction Output at 11/4/2026 11:13:57 AM ****************
-Pet name is Jlgjdlgj
+Cost per service is $200.00
+Total weekly cost is $400.00
+************** Transaction Output at 11/23/2026 12:06:26 PM ****************
+Pet name is Fritzie
 Service type is Pet Sitting
 Number of walks/services per week is 2
-Cost per service is $35.00
-Total weekly cost is $70.00
-************** Transaction Output at 11/4/2026 11:14:19 AM ****************
-Pet name is sdgfdgf
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $100.00
-Total weekly cost is $400.00
-************** Transaction Output at 11/11/2026 11:37:43 AM ****************
-Pet name is Jeter
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $100.00
-Total weekly cost is $400.00
-************** Transaction Output at 11/11/2026 11:39:51 AM ****************
-Pet name is Jeter
-Service type is 
-Number of walks/services per week is 4
-Cost per service is $0.00
-Total weekly cost is $0.00
-************** Transaction Output at 11/11/2026 11:42:57 AM ****************
-Pet name is Jeter
-Service type is Dog Walk
-Number of walks/services per week is 4
-Cost per service is $100.00
-Total weekly cost is $400.00
+Cost per service is $300.00
+Total weekly cost is $600.00

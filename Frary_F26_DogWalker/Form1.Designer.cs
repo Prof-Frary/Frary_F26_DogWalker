@@ -42,7 +42,12 @@
             rdoDogPark = new RadioButton();
             rdoDogWalk = new RadioButton();
             openFileDialog1 = new OpenFileDialog();
+            menuStrip1 = new MenuStrip();
+            printLogFileToolStripMenuItem = new ToolStripMenuItem();
+            settSettingsToolStripMenuItem = new ToolStripMenuItem();
+            quitToolStripMenuItem = new ToolStripMenuItem();
             groupBox1.SuspendLayout();
+            menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -50,7 +55,7 @@
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 14.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Blue;
-            label1.Location = new Point(93, 9);
+            label1.Location = new Point(92, 36);
             label1.Name = "label1";
             label1.Size = new Size(275, 25);
             label1.TabIndex = 0;
@@ -60,7 +65,7 @@
             // 
             lblPetName.AutoSize = true;
             lblPetName.Font = new Font("Segoe UI", 12F);
-            lblPetName.Location = new Point(21, 120);
+            lblPetName.Location = new Point(24, 140);
             lblPetName.Name = "lblPetName";
             lblPetName.Size = new Size(77, 21);
             lblPetName.TabIndex = 1;
@@ -69,7 +74,7 @@
             // txtPetName
             // 
             txtPetName.Font = new Font("Segoe UI", 12F);
-            txtPetName.Location = new Point(156, 112);
+            txtPetName.Location = new Point(156, 132);
             txtPetName.Name = "txtPetName";
             txtPetName.Size = new Size(271, 29);
             txtPetName.TabIndex = 2;
@@ -146,7 +151,7 @@
             groupBox1.Controls.Add(rdoPetSitting);
             groupBox1.Controls.Add(rdoDogPark);
             groupBox1.Controls.Add(rdoDogWalk);
-            groupBox1.Location = new Point(42, 54);
+            groupBox1.Location = new Point(42, 74);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(385, 52);
             groupBox1.TabIndex = 9;
@@ -193,6 +198,36 @@
             // 
             openFileDialog1.FileName = "openFileDialog1";
             // 
+            // menuStrip1
+            // 
+            menuStrip1.Items.AddRange(new ToolStripItem[] { printLogFileToolStripMenuItem, settSettingsToolStripMenuItem, quitToolStripMenuItem });
+            menuStrip1.Location = new Point(0, 0);
+            menuStrip1.Name = "menuStrip1";
+            menuStrip1.Size = new Size(467, 24);
+            menuStrip1.TabIndex = 10;
+            menuStrip1.Text = "menuStrip1";
+            // 
+            // printLogFileToolStripMenuItem
+            // 
+            printLogFileToolStripMenuItem.Name = "printLogFileToolStripMenuItem";
+            printLogFileToolStripMenuItem.Size = new Size(88, 20);
+            printLogFileToolStripMenuItem.Text = "Print Log File";
+            printLogFileToolStripMenuItem.Click += printLogFileToolStripMenuItem_Click;
+            // 
+            // settSettingsToolStripMenuItem
+            // 
+            settSettingsToolStripMenuItem.Name = "settSettingsToolStripMenuItem";
+            settSettingsToolStripMenuItem.Size = new Size(80, 20);
+            settSettingsToolStripMenuItem.Text = "Set Settings";
+            settSettingsToolStripMenuItem.Click += settSettingsToolStripMenuItem_Click;
+            // 
+            // quitToolStripMenuItem
+            // 
+            quitToolStripMenuItem.Name = "quitToolStripMenuItem";
+            quitToolStripMenuItem.Size = new Size(42, 20);
+            quitToolStripMenuItem.Text = "Quit";
+            quitToolStripMenuItem.Click += btnQuit_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -208,11 +243,15 @@
             Controls.Add(txtPetName);
             Controls.Add(lblPetName);
             Controls.Add(label1);
+            Controls.Add(menuStrip1);
+            MainMenuStrip = menuStrip1;
             Name = "Form1";
             Text = "Frary Dog Walker Transaction Form";
             Load += Form1_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
+            menuStrip1.ResumeLayout(false);
+            menuStrip1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -233,5 +272,9 @@
         private RadioButton rdoDogPark;
         private RadioButton rdoDogWalk;
         private OpenFileDialog openFileDialog1;
+        private MenuStrip menuStrip1;
+        private ToolStripMenuItem printLogFileToolStripMenuItem;
+        private ToolStripMenuItem settSettingsToolStripMenuItem;
+        private ToolStripMenuItem quitToolStripMenuItem;
     }
 }
