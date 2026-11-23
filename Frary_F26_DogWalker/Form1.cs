@@ -232,6 +232,13 @@ namespace Frary_F26_DogWalker
 
         private void settSettingsToolStripMenuItem_Click(object sender, EventArgs e)
         {
+            // we need to prepopulate the text boxes in the second form
+            // with the current values of the service costs
+            // by default the text boxes are private so we need to change the
+            // modifier property of the text boxes
+
+
+
             secondForm.ShowDialog();
         }
 
