@@ -8,7 +8,7 @@ namespace Frary_F26_DogWalker
     public partial class Form1 : Form
     {
         private string petServiceTransOutput = "TranactionOutput.txt";
-        private string petServiceCFG = "PetServicesCFG.txt";
+      
         private string serviceType;
         private const int LISTBOX = 1;
         private const int FILE = 2;
@@ -166,7 +166,7 @@ namespace Frary_F26_DogWalker
                 try // try catch block to handle file not found exception
                 {
                     numTries++;
-                    sr = File.OpenText(petServiceCFG);
+                    sr = File.OpenText(secondForm.petServiceCFG);
                     // if file exists the rest of this code runs 
                     fileExists = true;
 
@@ -186,12 +186,12 @@ namespace Frary_F26_DogWalker
                     {
                         // need the message box otherwise the user might be confused why they are getting the 
                         // OPenFile Dialog box
-                        MessageBox.Show("The configuration file " + petServiceCFG + " was not found. Please select the file. \n The message was " + ex.Message,
+                        MessageBox.Show("The configuration file " + secondForm.petServiceCFG + " was not found. Please select the file. \n The message was " + ex.Message,
                             "File Not Found", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         openFileDialog1.InitialDirectory = Directory.GetCurrentDirectory();
                         openFileDialog1.Filter = "Text files (*.txt)|*.txt|All files (*.*)|*.*";
                         openFileDialog1.ShowDialog();
-                        petServiceCFG = openFileDialog1.FileName;
+                        secondForm.petServiceCFG = openFileDialog1.FileName;
                     }
                     else
                     {
